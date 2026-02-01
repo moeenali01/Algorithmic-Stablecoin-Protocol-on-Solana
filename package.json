@@ -1,0 +1,33 @@
+{
+  "license": "ISC",
+  "type": "module",
+  "scripts": {
+    "lint:fix": "prettier */*.js \"*/**/*{.js,.ts}\" -w",
+    "lint": "prettier */*.js \"*/**/*{.js,.ts}\" --check",
+    "test": "mocha --loader=ts-node/esm -t 1000000 'tests/**/*.test.ts'",
+    "test:bankrun": "mocha --loader=ts-node/esm -t 1000000 'tests/**/*.test.ts'",
+    "test:single": "mocha --loader=ts-node/esm -t 1000000",
+    "build": "anchor build",
+    "deploy": "anchor deploy",
+    "init-config": "ts-node --esm scripts/initializeConfig.ts"
+  },
+  "devDependencies": {
+    "@coral-xyz/anchor": "^0.32.1",
+    "@pythnetwork/pyth-solana-receiver": "^0.13.0",
+    "@solana/web3.js": "^1.98.4",
+    "@types/bn.js": "^5.1.0",
+    "@types/chai": "^4.3.20",
+    "@types/mocha": "^9.1.1",
+    "anchor-bankrun": "^0.5.0",
+    "chai": "^4.5.0",
+    "mocha": "^9.2.2",
+    "prettier": "^2.6.2",
+    "solana-bankrun": "^0.4.0",
+    "ts-mocha": "^10.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.4.14"
+  }
+}
